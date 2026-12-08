@@ -1,105 +1,130 @@
-<p align="center">
-  <img src="https://img.shields.io/badge/Power%20BI-Data%20Visualization-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
-  <img src="https://img.shields.io/badge/Business-Intelligence-blueviolet?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Status-Learning-success?style=for-the-badge" />
-</p>
+<div align="center">
 
-📌 About
+<img src="https://img.shields.io/badge/POWER%20BI-DATA%20ANALYTICS-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
 
-This repository showcases my learning and practical work in Microsoft Power BI, focusing on data analysis, data visualization, and business intelligence.
+# ⚡ POWER BI | DATA INTELLIGENCE
 
-The goal is to transform raw data into meaningful insights through interactive dashboards, reports, and visual representations that support data-driven decision-making.
+### Transforming Raw Data into Meaningful Insights
 
-🎯 Objectives
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=20&pause=1000&color=A970FF&center=true&vCenter=true&width=600&lines=Data+Analytics+%7C+Business+Intelligence;Interactive+Dashboard+Development;Turning+Data+Into+Decisions" />
 
-Analyze and interpret datasets.
+</div>
 
-Create interactive dashboards and reports.
+---
 
-Transform and clean data using Power Query.
+## ◈ ABOUT THE PROJECT
 
-Build data models and relationships.
+Welcome to my **Power BI Analytics Repository** — a collection of data analytics experiments, dashboard development, and business intelligence practices.
 
-Perform calculations using DAX.
+My focus is on transforming complex datasets into visually engaging, interactive, and insight-driven dashboards that help uncover hidden patterns, monitor performance, and support smarter decisions.
 
-Identify trends, patterns, and business insights.
+> DATA IS MORE THAN NUMBERS. IT TELLS A STORY.
 
-🛠️ Tools & Technologies
+---
 
-Tool
+## ◈ ANALYTICS ECOSYSTEM
 
-Purpose
+| TECHNOLOGY | APPLICATION |
+|:---|:---|
+| 🟡 Microsoft Power BI | Interactive dashboards |
+| ⚙️ Power Query | Data cleaning & transformation |
+| 🧮 DAX | Advanced calculations |
+| 📊 Data Visualization | Charts, graphs & KPIs |
+| 🔗 Data Modeling | Relationships & structured data |
+| 📗 Microsoft Excel | Data preparation |
 
-Microsoft Power BI
+---
 
-Data visualization
+## ◈ CORE CAPABILITIES
 
-Power Query
+**01 — DATA PREPROCESSING**
+- Data cleaning and transformation
+- Handling missing and inconsistent values
+- Data formatting and preparation
 
-Data cleaning and transformation
+**02 — DATA INTELLIGENCE**
+- Data analysis and interpretation
+- Trend and pattern identification
+- KPI monitoring
 
-DAX
+**03 — VISUAL ANALYTICS**
+- Interactive dashboards
+- Dynamic charts and graphs
+- Business performance reports
 
-Calculations and measures
+**04 — BUSINESS INTELLIGENCE**
+- Data-driven decision-making
+- Performance tracking
+- Insight generation
 
-Excel
+---
 
-Data preparation
+## ◈ DATA ANALYTICS WORKFLOW
 
-Data Modeling
+```text
+       RAW DATA
+           |
+           ▼
+     DATA IMPORT
+           |
+           ▼
+    DATA CLEANING
+      (Power Query)
+           |
+           ▼
+     DATA MODELING
+           |
+           ▼
+     DAX CALCULATIONS
+           |
+           ▼
+   INTERACTIVE DASHBOARD
+           |
+           ▼
+    BUSINESS INSIGHTS
+```
 
-Establishing relationships
+---
 
-📊 Key Concepts
+## ◈ DASHBOARD SHOWCASE
 
-Data Cleaning & Transformation
+Add screenshots of your Power BI dashboards here.
 
-Data Visualization
+```text
+📂 PowerBI/
+ ├── 📁 Datasets/
+ ├── 📁 Dashboard/
+ ├── 📁 Screenshots/
+ ├── 📁 Reports/
+ └── 📄 README.md
+```
 
-Interactive Dashboards
+---
 
-KPI Analysis
+## ◈ WHAT I'M EXPLORING
 
-Data Modeling
+- Advanced DAX functions
+- Data storytelling
+- Interactive report design
+- Business performance analytics
+- Advanced dashboard development
 
-DAX Functions
+---
 
-Business Intelligence
+## ◈ CONNECT WITH ME
 
-Report Development
+**KAVIYA R**
 
-📁 Repository Structure
+💻 GitHub: https://github.com/kaviya-Shining
 
-PowerBI/
-│
-├── Datasets/
-│
-├── Dashboards/
-│
-├── Reports/
-│
-├── Screenshots/
-│
-└── README.md
+💼 LinkedIn: https://linkedin.com/in/kaviya-r-17326a419
 
-🚀 Learning Outcomes
+---
 
-Developed an understanding of business intelligence concepts.
+<div align="center">
 
-Learned to convert raw datasets into visual insights.
+### ✨ ANALYZE. VISUALIZE. INNOVATE.
 
-Practiced dashboard creation and report development.
+*Turning data into decisions, one dashboard at a time.*
 
-Improved analytical and data interpretation skills.
-
-👩‍💻 Author
-
-Kaviya R
-
-GitHub: @kaviya-Shining
-
-LinkedIn: Kaviya R
-
-<p align="center">
-  ⭐ If you find this repository useful, consider giving it a star!
-</p>
+</div>
